@@ -60,9 +60,28 @@
             background-color: #008bbb; /* Enactor Blue */
             transform: skewX(-45deg);
         }
+
+        /* Loading Bar Animation */
+        @keyframes loading {
+            0% { transform: translateX(-100%); }
+            50% { transform: translateX(0); }
+            100% { transform: translateX(100%); }
+        }
     </style>
 </head>
 <body class="bg-white text-enactor-black antialiased">
+
+    <div id="preloader" class="fixed inset-0 z-[100] bg-white flex flex-col items-center justify-center transition-opacity duration-700 ease-out">
+        <div class="w-20 h-20 mb-4">
+            <img src="site-assets/Enactor-logo-wheel-rotation.gif" alt="Loading" class="w-full h-full object-contain">
+        </div>
+        <div class="flex flex-col items-center gap-1">
+            <span class="text-enactor-black font-bold text-sm tracking-widest uppercase animate-pulse">Loading Experience</span>
+            <div class="h-0.5 w-24 bg-gray-100 rounded-full overflow-hidden mt-2">
+                <div class="h-full bg-enactor-blue w-full animate-[loading_1s_ease-in-out_infinite]"></div>
+            </div>
+        </div>
+    </div>
 
     <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
         <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
@@ -318,11 +337,29 @@
     </div>
 
     <script>
+        // 1. Mobile Menu Logic
         const btn = document.getElementById('mobile-menu-btn');
         const menu = document.getElementById('mobile-menu');
 
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
+        if(btn && menu) {
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        }
+
+        // 2. Preloader Logic
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            
+            // Wait an extra 800ms to ensure the video buffer is ready and animation is seen
+            setTimeout(() => {
+                preloader.classList.add('opacity-0');
+                
+                // Remove from DOM after fade-out transition (700ms) completes
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 700); 
+            }, 800);
         });
     </script>
 
