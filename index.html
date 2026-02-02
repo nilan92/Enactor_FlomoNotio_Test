@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enactor Edge | Unified Commerce Platform</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        enactor: {
+                            black: '#212A34',   
+                            deep: '#3a4c5e',  
+                            blue: '#008bbb',   
+                            light: '#4ac0e7',  
+                            pink: '#de6778',  
+                            iceberg: '#ecf5fc',  
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Axiforma', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'dynamic-gradient': 'linear-gradient(135deg, #212A34 0%, #008bbb 60%, #de6778 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Enactor Dual Angled Lines Brand Element */
+        .dual-lines::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: 0;
+            width: 60px;
+            height: 4px;
+            background-color: #de6778; /* Light Carmine Pink */
+            transform: skewX(-45deg);
+        }
+        .dual-lines::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            right: 20px;
+            width: 40px;
+            height: 4px;
+            background-color: #008bbb; /* Enactor Blue */
+            transform: skewX(-45deg);
+        }
+    </style>
+</head>
+<body class="bg-white text-enactor-black antialiased">
+
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            
+            <div class="w-32">
+                <img src="site-assets/Enactor Logo - Dark.png" alt="Enactor Logo" class="w-full h-auto">
+            </div>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="text-sm font-medium text-enactor-black hover:text-enactor-blue transition">Platform</a>
+                <a href="#" class="text-sm font-medium text-enactor-black hover:text-enactor-blue transition">Solutions</a>
+                <a href="#" class="text-sm font-medium text-enactor-black hover:text-enactor-blue transition">Partners</a>
+                <button class="bg-enactor-blue hover:bg-enactor-deep text-white px-6 py-3 rounded-md text-sm font-bold transition shadow-lg hover:shadow-xl">
+                    Book a Meeting
+                </button>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-enactor-black p-2 hover:bg-gray-100 rounded-md transition focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-20 shadow-lg">
+            <div class="flex flex-col p-6 space-y-4">
+                <a href="#" class="text-lg font-medium text-enactor-black hover:text-enactor-blue">Platform</a>
+                <a href="#" class="text-lg font-medium text-enactor-black hover:text-enactor-blue">Solutions</a>
+                <a href="#" class="text-lg font-medium text-enactor-black hover:text-enactor-blue">Partners</a>
+                <hr class="border-gray-100">
+                <button class="w-full bg-enactor-blue hover:bg-enactor-deep text-white px-6 py-3 rounded-md text-sm font-bold transition shadow-md">
+                    Book a Meeting
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-24 lg:pt-48 lg:pb-32 overflow-hidden bg-dynamic-gradient text-white">
+        <div class="absolute inset-0 opacity-10 pointer-events-none mix-blend-overlay">
+             <video autoplay loop muted playsinline class="w-full h-full object-cover">
+                <source src="site-assets/No-1 Unified Commerce Platform.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center relative z-10">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 backdrop-blur-md">
+                    <span class="w-2 h-2 rounded-full bg-enactor-pink animate-pulse"></span>
+                    <span class="text-xs font-bold tracking-wide uppercase">New Architecture</span>
+                </div>
+                
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-[1.1] tracking-tight">
+                    Desired Agility. <br />
+                    <span class="text-enactor-light">Required Resilience.</span>
+                </h1>
+                
+                <p class="text-lg text-enactor-iceberg max-w-lg leading-relaxed font-light">
+                    Enactor Edge brings cloud-native power directly into your store. 
+                    Keep trading, taking money, and serving customers—even when the world disconnects.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <button class="bg-enactor-pink hover:bg-white hover:text-enactor-pink text-white px-8 py-4 rounded-md font-bold transition flex items-center justify-center gap-2 group">
+                        Discover Edge
+                        <svg class="group-hover:translate-x-1 transition-transform" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </button>
+                    <button class="border border-white/30 text-white px-8 py-4 rounded-md font-bold hover:bg-white hover:text-enactor-blue transition">
+                        View Specs
+                    </button>
+                </div>
+
+                <div class="pt-8 opacity-80">
+                    <p class="text-xs uppercase tracking-widest mb-4">Proud Member Of</p>
+                    <img src="site-assets/MACH Alliance logo 2026.png" alt="MACH Alliance" class="h-16 w-auto">
+                </div>
+            </div>
+
+            <div class="relative hidden lg:block">
+                <div class="relative w-full aspect-square bg-white/5 rounded-2xl border border-white/10 backdrop-blur-sm p-8 flex items-center justify-center shadow-2xl">
+                    <div class="text-center">
+                        <div class="mb-6 relative mx-auto">
+                            <video autoplay loop muted playsinline class="object-contain drop-shadow-2xl rounded-xl">
+                                <source src="site-assets/discriptive-infographic-animated-assets/Mobile pos.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Always Trading</h3>
+                        <p class="text-white">100% Uptime Guarantee</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-enactor-black py-24 relative overflow-hidden text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8 relative z-10">
+            <div class="dual-lines relative w-24 mx-auto mb-12"></div>
+
+            <h2 class="text-3xl md:text-5xl font-bold leading-tight">
+                "If I closed a store before Christmas, <br/> I should emigrate."
+            </h2>
+            <div class="flex items-center justify-center gap-4 mt-8">
+                <div class="w-16 h-16 rounded-full bg-gray-600 overflow-hidden border-2 border-enactor-blue">
+                     <div class="w-full h-full bg-gray-500">
+                        <img src="site-assets/Enactor-logo-wheel-rotation.gif" alt="Testimonial Avatar" class="w-full h-full object-cover">
+                     </div>
+                </div>
+                <div class="text-left">
+                    <p class="text-white font-bold text-lg">COO, Major Retailer</p>
+                    <p class="text-enactor-light text-sm">Tesco (20 Years Ago)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 max-w-7xl mx-auto px-6 bg-enactor-iceberg">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl font-extrabold text-enactor-black mb-4">The Edge Architecture</h3>
+            <p class="text-enactor-deep max-w-2xl mx-auto">Replacing heavy Windows POS with lightweight agility using isometric principles.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition border-t-4 border-enactor-blue group">
+                <div class="w-full h-48 mb-6 mx-auto rounded-xl flex items-center justify-center overflow-hidden">
+                    <video autoplay loop muted playsinline class="object-contain mix-blend-multiply">
+                        <source src="site-assets/discriptive-infographic-animated-assets/Mach.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h4 class="text-xl font-bold text-enactor-black mb-3 text-center">Lightweight Appliances</h4>
+                <p class="text-gray-600 text-center text-sm leading-relaxed">
+                    Nimble Android Edge appliances replace heavy hardware. Minimum local storage, maximum speed.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition border-t-4 border-enactor-pink group">
+                <div class="w-full h-48 rounded-xl mb-6 mx-auto flex items-center justify-center overflow-hidden">
+                    <video autoplay loop muted playsinline class=" object-contain mix-blend-multiply">
+                        <source src="site-assets/discriptive-infographic-animated-assets/fiscal.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h4 class="text-xl font-bold text-enactor-black mb-3 text-center">Cloud-Native Logic</h4>
+                <p class="text-gray-600 text-center text-sm leading-relaxed">
+                    Running Linux and containers locally in-store to handle heavy computation and data management.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition border-t-4 border-enactor-blue group">
+                <div class="w-full h-48 mb-6 mx-auto rounded-xl flex items-center justify-center overflow-hidden">
+                     <video autoplay loop muted playsinline class="object-contain mix-blend-multiply">
+                        <source src="site-assets/discriptive-infographic-animated-assets/toolkit.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h4 class="text-xl font-bold text-enactor-black mb-3 text-center">Network Immune</h4>
+                <p class="text-gray-600 text-center text-sm leading-relaxed">
+                    No WAN? No LAN? No problem. The store operates autonomously and syncs when connectivity returns.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-enactor-black text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1">
+                <img src="site-assets/Retail Edge Logo - 1 [white].png" alt="Retail Edge" class="h-8 mb-6">
+                <p class="text-gray-400 text-sm">
+                    Empowering retailers with MACH-based unified commerce platforms.
+                </p>
+            </div>
+            <div>
+                <h5 class="font-bold mb-4 text-enactor-light">Solutions</h5>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-white">Unified Commerce</a></li>
+                    <li><a href="#" class="hover:text-white">Enactor Edge</a></li>
+                    <li><a href="#" class="hover:text-white">Order Management</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-4 text-enactor-light">Company</h5>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-white">About Us</a></li>
+                    <li><a href="#" class="hover:text-white">Careers</a></li>
+                    <li><a href="#" class="hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-4 text-enactor-light">Contact</h5>
+                <p class="text-sm text-gray-400">info@enactor.co.uk</p>
+                <div class="flex gap-4 mt-4">
+                    <div class="w-8 h-8 bg-gray-700 rounded flex items-center justify-center">in</div>
+                    <div class="w-8 h-8 bg-gray-700 rounded flex items-center justify-center">X</div>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-xs">
+            &copy; 2026 Enactor Ltd. All Rights Reserved. <span class="mx-2">|</span> Prototype Design by <strong class="text-white">Flomo Notio</strong>
+        </div>
+    </footer>
+
+    <div class="bg-gray-50 border-t-4 border-enactor-pink py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-3 mb-8">
+                <div class="h-px bg-gray-300 flex-1"></div>
+                <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Candidate Assessment Notes</span>
+                <div class="h-px bg-gray-300 flex-1"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12 text-sm">
+                
+                <div class="space-y-4">
+                    <h4 class="font-bold text-enactor-black flex items-center gap-2 text-lg">
+                        <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path></svg>
+                        Executed (Design Logic)
+                    </h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Focused on <strong>Visual Hierarchy</strong> through strategic <strong>Negative Space</strong> and strict <strong>Grid Alignment</strong>. 
+                        Adhered to Brand Guidelines (Colors <code>#212A34</code>, Dual-Line motifs) to ensure the interface breathes while maintaining enterprise information density.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-bold text-enactor-black flex items-center gap-2 text-lg">
+                        <svg class="w-5 h-5 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Constraints & Omissions
+                    </h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Proprietary <strong>Axiforma</strong> font substituted with 'Inter'. 
+                        Advanced SEO, custom CSS/JS animations, and granular content validation were omitted. Logo usage and specific context may vary slightly from production standards due to brief ambiguity.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-bold text-enactor-black flex items-center gap-2 text-lg">
+                        <svg class="w-5 h-5 text-enactor-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        Production Capabilities
+                    </h4>
+                    <ul class="text-gray-600 space-y-3">
+                        <li class="flex gap-3 items-start">
+                            <svg class="w-4 h-4 text-enactor-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Deployment of <strong>Custom Code</strong> architecture (React/Next.js) for scalability.</span>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <svg class="w-4 h-4 text-enactor-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Bespoke <strong>WebGL micro-interactions</strong> & GSAP animations.</span>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <svg class="w-4 h-4 text-enactor-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Full <strong>Semantic HTML</strong> & SEO optimization.</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
